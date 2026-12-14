@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt tuần đầu (Activation D7), hiện 34% (4.080 ÷ 12.000 tài khoản mới trong Khối 2), màu VÀNG.
+- Luật chạy đầu tiên: Chưa có luật nào kích hoạt ngay tháng đầu, nhưng Luật 1 (L1 ⏹) sẽ chạy đầu tiên nếu traffic quảng cáo Đợt 3 (W2 tụt xuống 33%, W6 còn 13%) kéo L1 xuống dưới 25% trong 2 tuần liên tiếp.
+- Tôi sẽ KHÔNG: Không đổ thêm ngân sách quảng cáo hoặc chạy khuyến mãi kéo lượt tải khi người mới chưa vượt qua bước xuất biên bản đầu tiên (vế KHÔNG THÌ của Luật 1).
